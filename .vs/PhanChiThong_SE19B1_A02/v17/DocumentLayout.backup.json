@@ -1,0 +1,1109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\customerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\customerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\converters\\roomstatustotextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\converters\\roomstatustotextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\converters\\dateonlytodatetimeconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\converters\\dateonlytodatetimeconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\customerdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\customerdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\customerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\customerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\reportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\reportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\bookinghistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\bookinghistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\bookinghistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\bookinghistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\implementations\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\implementations\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\reportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\reportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\roompage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\roompage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\roomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\roomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\converters\\roomtypeidtonameconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\converters\\roomtypeidtonameconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businessobjects\\models\\bookingreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\bookingreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\reportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\reportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\customerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\customerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\customerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\customerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\roompage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\roompage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\customerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\customerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\bookingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\bookingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\bookinghistorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\bookinghistorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\pages\\bookingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\pages\\bookingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\roomtypedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\roomtypedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\roomtypedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\roomtypedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\bookingdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\bookingdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\bookingdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\bookingdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\bookingdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\bookingdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\dialogs\\roomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\dialogs\\roomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\converters\\customeridtonameconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\converters\\customeridtonameconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\infrastructure\\serviceregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\infrastructure\\serviceregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\interfaces\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\interfaces\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\interfaces\\iroomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\interfaces\\iroomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\interfaces\\iroomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\interfaces\\iroomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\implementations\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\implementations\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\implementations\\roomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\implementations\\roomtyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\dataaccesslayer\\implementations\\roomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71CD7F0-2FAF-47E4-BAF8-E84B06C8E63F}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\implementations\\roomrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\implementations\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\implementations\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\interfaces\\iroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\interfaces\\iroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\implementations\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\implementations\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\implementations\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\implementations\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\implementations\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\implementations\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businesslogiclayer\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71F24111-EE5E-45AF-9B2D-78A3BA1AF257}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businessobjects\\models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businessobjects\\models\\roominformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\roominformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\businessobjects\\models\\fuminihotelmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4452EF20-6B64-44D7-842B-91B490C98424}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\fuminihotelmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|d:\\fptdocuments\\semester_5\\prn212\\code_demo_lop\\asm\\phanchithong_se19b1_a01\\phanchithong_se19b1_a02\\phanchithong_se19b1_a01\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F63E438F-DB18-49A8-B6E9-A6FE19100FCA}|PhanChiThong_SE19B1_A01\\PhanChiThongWPF.csproj|solutionrelative:phanchithong_se19b1_a01\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportPage.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:49:39.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerPage.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:48:04.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerDialog.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T07:02:03.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\App.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\App.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\App.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:42:03.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoomStatusToTextConverter.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomStatusToTextConverter.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomStatusToTextConverter.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomStatusToTextConverter.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomStatusToTextConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:48:26.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:48:32.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DateOnlyToDateTimeConverter.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\DateOnlyToDateTimeConverter.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\DateOnlyToDateTimeConverter.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\DateOnlyToDateTimeConverter.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\DateOnlyToDateTimeConverter.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:15:25.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingHistoryViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BookingHistoryViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\BookingHistoryViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BookingHistoryViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\BookingHistoryViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIAywDMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:48:51.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingHistoryPage.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:42:04.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerDialog.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\CustomerDialog.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T07:02:07.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\ReportViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\ReportViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\ReportViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\ReportViewModel.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAQwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:55:02.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoomPage.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:50:33.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Implementations\\BookingRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\BookingRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Implementations\\BookingRepository.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAiwE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:29:52.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoomDialog.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T04:27:15.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoomTypeIdToNameConverter.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomTypeIdToNameConverter.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomTypeIdToNameConverter.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomTypeIdToNameConverter.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\RoomTypeIdToNameConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:47:53.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookingReservation.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\BookingReservation.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\BookingReservation.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\BookingReservation.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\BookingReservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T07:20:08.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomerWindow.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:32:31.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\App.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\App.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\App.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:53:47.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReportPage.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ReportPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:50:13.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerWindow.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\CustomerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:51:27.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:54:09.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA2wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:29:12.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RoomPage.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\RoomPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:50:41.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:49:03.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CustomerPage.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\CustomerPage.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAWwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:48:50.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookingPage.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:47:31.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BookingHistoryPage.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingHistoryPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:48:44.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BookingPage.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Pages\\BookingPage.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:47:42.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RoomTypeDialog.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T07:02:21.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RoomTypeDialog.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomTypeDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T07:02:13.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BookingDetailDialog.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:58:58.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BookingDetailDialog.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\BookingDetailDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T06:58:39.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BookingDetailViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BookingDetailViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\BookingDetailViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BookingDetailViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\BookingDetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:48:44.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RoomViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\RoomViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\RoomViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\RoomViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\RoomViewModel.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAywHoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:25:46.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RoomDialog.xaml.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\Dialogs\\RoomDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:27:30.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\ProfileViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\ProfileViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\ProfileViewModel.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAswC0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:54:53.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CustomerViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\CustomerViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\CustomerViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\CustomerViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\CustomerViewModel.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwFkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:50:38.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BookingViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BookingViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\BookingViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BookingViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\BookingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4BAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:50:16.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\RelayCommand.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\RelayCommand.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\RelayCommand.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:47:43.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA5wCsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:40:06.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:24:19.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CustomerIdToNameConverter.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\CustomerIdToNameConverter.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\CustomerIdToNameConverter.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\CustomerIdToNameConverter.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\CustomerIdToNameConverter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:48:36.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BoolToVisibilityConverter.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\BoolToVisibilityConverter.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\Converters\\BoolToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:48:33.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:48:42.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:27:52.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IRoomTypeRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\IRoomTypeRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Interfaces\\IRoomTypeRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\IRoomTypeRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Interfaces\\IRoomTypeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:32:34.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IRoomRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\IRoomRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Interfaces\\IRoomRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\IRoomRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Interfaces\\IRoomRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:30:55.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Interfaces\\IBookingRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Interfaces\\IBookingRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Interfaces\\IBookingRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:29:16.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ServiceRegistry.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\ServiceRegistry.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\ServiceRegistry.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\ServiceRegistry.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\ServiceRegistry.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA7wBUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:43:25.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\UserSession.cs",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Infrastructure\\UserSession.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Infrastructure\\UserSession.cs",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Infrastructure\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:43:21.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Implementations\\CustomerRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\CustomerRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Implementations\\CustomerRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA3wEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:27:24.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RoomService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\RoomService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Implementations\\RoomService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\RoomService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Implementations\\RoomService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:37:51.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IRoomService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\IRoomService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Interfaces\\IRoomService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\IRoomService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Interfaces\\IRoomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:39:26.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\IReportService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Interfaces\\IReportService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\IReportService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Interfaces\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:39:31.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\ReportService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Implementations\\ReportService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\ReportService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Implementations\\ReportService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:37:42.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "RoomRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\RoomRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Implementations\\RoomRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\RoomRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Implementations\\RoomRepository.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:32:17.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RoomTypeRepository.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\RoomTypeRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Implementations\\RoomTypeRepository.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\DataAccessLayer\\Implementations\\RoomTypeRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Implementations\\RoomTypeRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:27:49.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\CustomerService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Implementations\\CustomerService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\CustomerService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Implementations\\CustomerService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwCIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:37:21.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:37:18.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\IBookingService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Interfaces\\IBookingService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Interfaces\\IBookingService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Interfaces\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:36:17.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Implementations\\AuthService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T05:47:20.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\BookingService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Implementations\\BookingService.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessLogicLayer\\Implementations\\BookingService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Implementations\\BookingService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:00:59.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "RoomType.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\RoomType.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\RoomType.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\RoomType.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\RoomType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:31:17.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RoomInformation.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\RoomInformation.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\RoomInformation.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\RoomInformation.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\RoomInformation.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:31:14.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "FuminiHotelManagementContext.cs",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\FuminiHotelManagementContext.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\FuminiHotelManagementContext.cs",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\BusinessObjects\\Models\\FuminiHotelManagementContext.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\FuminiHotelManagementContext.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:18:38.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\appsettings.json",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\appsettings.json",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\appsettings.json",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T05:44:52.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:51:51.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml",
+              "ToolTip": "D:\\FPTDocuments\\Semester_5\\PRN212\\Code_Demo_Lop\\Asm\\PhanChiThong_SE19B1_A01\\PhanChiThong_SE19B1_A02\\PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "PhanChiThong_SE19B1_A01\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T02:52:12.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAEVAAAAAAAAAAAowBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-24T04:43:39.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
